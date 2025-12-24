@@ -1,0 +1,119 @@
+.sous-conteneur-contact{
+      .titre{
+         color: #4e4caf;
+         font-weight: 700;
+      }
+
+      .sous-titre{
+          font-size: 35px;
+          color: black;
+          margin: 10px 0 45px 0;
+          position: relative;
+
+          &::before{
+            content: "";
+            position: absolute;
+            height: 2px;
+            width: 350px;
+            bottom: -5px;
+            left: 0;
+            background: linear-gradient(to right, transparent, #4e4caf, transparent);
+          }
+      }
+
+      .grid{
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+         gap: 45px;
+
+         .gauche{
+
+             form{
+                   display: flex;
+                   flex-direction: column;
+                   border: 2px solid #4e4caf;
+                   gap: 10px;
+                   border-radius: 8px;
+                   padding: 50px;
+                   width: 100%;
+
+
+                   .nom, .email, .message {
+                          display: flex;
+                          flex-flow: column;
+                          color: black;
+
+                          input{
+                             border: 1px solid #4e4caf;
+                             outline: none;
+                             border-radius: 4px;
+                             padding: 10px;
+                          }
+
+                          label{
+                            margin-bottom: 4px;
+                          }
+
+                          textarea{
+                             border: 1px solid #4e4caf;
+                             outline: none;
+                             border-radius: 4px;
+                             padding: 10px;
+                          }
+                   }
+
+                   button{
+                       padding: 8px 10px;
+                       outline: none;
+                       font-size: 17px;
+                       border: 2px solid #4e4caf;
+                       background-color: #4e4caf;
+                       width: 50%;
+                       color: white;
+                       border-radius: 20px;
+                       cursor: pointer;
+                       margin-top: 10px;
+                   }
+             }
+
+         }
+
+         .droite{
+            
+            .conteneur-image{
+                   display: flex;
+                   align-items: flex-start;
+                   gap: 15px;
+                   position: relative;
+
+                   .image-un{
+                        width: 250px;
+                        height: 430px;
+                        overflow: hidden;
+                        border-radius: 150px;
+
+                        img{
+                           width: 700px;
+                        }
+                   }
+
+                   .image-deux{
+                        width: 200px;
+                        height: 200px;
+                        border-radius: 50%;
+                        margin-top: 50px;
+                   }
+
+                   .image-trois{
+                       position: absolute;
+                       bottom: 80px;
+                       right: 120px;
+                       height: 80px;
+                       width: 80px;
+                       border-radius: 50%;
+                   }
+            }
+
+         }
+      }
+}
